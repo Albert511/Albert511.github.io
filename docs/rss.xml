@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Lucas's Blog</title><link>https://Albert511.github.io</link><description>LOVE AND PEASE</description><copyright>Lucas's Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/43559840?v=4&amp;size=64</url><title>avatar</title><link>https://Albert511.github.io</link></image><lastBuildDate>Mon, 07 Sep 2026 01:45:56 +0000</lastBuildDate><managingEditor>Lucas's Blog</managingEditor><ttl>60</ttl><webMaster>Lucas's Blog</webMaster><item><title>lucas-home开发环境的搭建</title><link>https://Albert511.github.io/post/lucas-home-kai-fa-huan-jing-de-da-jian.html</link><description># lucas-home开发环境的搭建
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Lucas's Blog</title><link>https://Albert511.github.io</link><description>LOVE AND PEASE</description><copyright>Lucas's Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/43559840?v=4&amp;size=64</url><title>avatar</title><link>https://Albert511.github.io</link></image><lastBuildDate>Fri, 27 Nov 2026 03:26:54 +0000</lastBuildDate><managingEditor>Lucas's Blog</managingEditor><ttl>60</ttl><webMaster>Lucas's Blog</webMaster><item><title>电脑</title><link>https://Albert511.github.io/post/dian-nao.html</link><description># 软件
+
+## 下载类软件
+
+### Mister Download Manager
+
+### Neat Download Manager
+
+### Internet Download Manager
+
+## 管理软件
+
+### Utools
+
+#### 1、Markdown
+
+#### 2、知犀思维导图
+
+### 腾讯管家
+
+## 浏览器
+
+### Google Chrome
+
+### Edge
+
+## 编辑器
+
+### typora
+
+在网盘中，有一个不需要付费的版本。</description><guid isPermaLink="true">https://Albert511.github.io/post/dian-nao.html</guid><pubDate>Fri, 27 Nov 2026 03:26:32 +0000</pubDate></item><item><title>lucas-home开发环境的搭建</title><link>https://Albert511.github.io/post/lucas-home-kai-fa-huan-jing-de-da-jian.html</link><description># lucas-home开发环境的搭建
 
 lucas-home
 
